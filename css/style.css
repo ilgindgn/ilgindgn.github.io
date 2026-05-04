@@ -240,8 +240,10 @@ body {
   padding: 50px;
   font: 14px/1.5 "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 15px;
-  color: #727272;
+  color: #333;
   font-weight: 400; }
+
+  <!-- color: #727272; -->	
 
 h1, h2, h3, h4, h5, h6 {
   color: #222;
