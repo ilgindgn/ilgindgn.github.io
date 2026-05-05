@@ -6,10 +6,10 @@
   src: url("../fonts/Noto-Sans-regular/Noto-Sans-regular.eot?#iefix") format("embedded-opentype"), local("Noto Sans"), local("Noto-Sans-regular"), url("../fonts/Noto-Sans-regular/Noto-Sans-regular.woff2") format("woff2"), url("../fonts/Noto-Sans-regular/Noto-Sans-regular.woff") format("woff"), url("../fonts/Noto-Sans-regular/Noto-Sans-regular.ttf") format("truetype"), url("../fonts/Noto-Sans-regular/Noto-Sans-regular.svg#NotoSans") format("svg"); }
 @font-face {
   font-family: 'Noto Sans';
-  font-weight: 450;
+  font-weight: 500;
   font-style: normal;
-  src: url("../fonts/Noto-Sans-450/Noto-Sans-450.eot");
-  src: url("../fonts/Noto-Sans-450/Noto-Sans-450.eot?#iefix") format("embedded-opentype"), local("Noto Sans Medium"), local("Noto-Sans-450"), url("../fonts/Noto-Sans-450/Noto-Sans-450.woff2") format("woff2"), url("../fonts/Noto-Sans-450/Noto-Sans-450.woff") format("woff"), url("../fonts/Noto-Sans-450/Noto-Sans-450.ttf") format("truetype"), url("../fonts/Noto-Sans-450/Noto-Sans-450.svg#NotoSans") format("svg"); }
+  src: url("../fonts/Noto-Sans-500/Noto-Sans-500.eot");
+  src: url("../fonts/Noto-Sans-500/Noto-Sans-500.eot?#iefix") format("embedded-opentype"), local("Noto Sans Medium"), local("Noto-Sans-500"), url("../fonts/Noto-Sans-500/Noto-Sans-500.woff2") format("woff2"), url("../fonts/Noto-Sans-500/Noto-Sans-500.woff") format("woff"), url("../fonts/Noto-Sans-500/Noto-Sans-500.ttf") format("truetype"), url("../fonts/Noto-Sans-500/Noto-Sans-500.svg#NotoSans") format("svg"); }
 @font-face {
   font-family: 'Noto Sans';
   font-weight: 700;
